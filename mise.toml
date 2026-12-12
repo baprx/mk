@@ -1,6 +1,6 @@
 [tools]
-ansible = "12.3.0"
-cargo-nextest = "0.9.105"
+ansible = { version = "12.3.0", python = "3.13" }
+cargo-nextest = "0.9.152"
 "github:taiki-e/cargo-llvm-cov" = "0.9.4"
 helm = "4.2.3"
 helmfile = "1.7.2"
@@ -8,6 +8,7 @@ kustomize = "5.8.1"
 pre-commit = "4.6.1"
 rust = { version = "stable", components = "llvm-tools" }
 tfswitch = "1.19.0"
+uv = "0.13.12"
 watchexec = "2.5.1"
 
 [tasks.build]
