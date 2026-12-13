@@ -9,7 +9,7 @@ pre-commit = "4.7.0"
 rust = { version = "stable", components = "llvm-tools" }
 tfswitch = "1.20.0"
 uv = "0.13.12"
-watchexec = "2.5.1"
+watchexec = "2.8.0"
 
 [tasks.build]
 run = "cargo build --release --locked"
