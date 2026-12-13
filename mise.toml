@@ -2,7 +2,7 @@
 ansible = { version = "12.3.0", python = "3.13" }
 cargo-nextest = "0.9.152"
 "github:taiki-e/cargo-llvm-cov" = "0.9.4"
-helm = "4.2.3"
+helm = "4.3.2"
 helmfile = "1.7.2"
 kustomize = "5.8.3"
 pre-commit = "4.6.1"
