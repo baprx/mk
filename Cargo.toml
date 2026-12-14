@@ -28,7 +28,7 @@ indicatif = "0.18.0"
 
 [dev-dependencies]
 # Parametrized testing
-rstest = "=0.26.1"
+rstest = "=0.29.1"
 
 # CLI testing
 assert_cmd = "=2.2.2"
