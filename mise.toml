@@ -7,7 +7,7 @@ helmfile = "1.8.7"
 kustomize = "5.8.3"
 pre-commit = "4.7.0"
 rust = { version = "stable", components = "llvm-tools" }
-tfswitch = "1.20.0"
+tfswitch = "1.21.0"
 uv = "0.13.13"
 watchexec = "2.8.0"
 
